@@ -1,15 +1,16 @@
-{
-    "name": "pps",
-    "version": "0.1.0",
-    "private": true,
-    "dependencies": {
-    },
-    "scripts": {
-      "start-app": "concurrently \"cd frontend && npm run start\" \"cd backend && npm run start\""
-    },
-    "devDependencies": {
-      "concurrently": "^3.6.1",
-      "nodemon": "^1.18.3"
-    }
-  }
-  
+﻿{
+    "version":  "0.1.0",
+    "private":  true,
+    "dependencies":  {
+
+                     },
+    "scripts":  {
+                    "start-app":  "concurrently \"cd frontend \u0026\u0026 npm run start\" \"cd backend \u0026\u0026 npm run start\""
+                },
+    "devDependencies":  {
+                            "concurrently":  "^3.6.1",
+                            "nodemon":  "^1.18.3"
+                        },
+    "description":  "Professional project: e-signature-platform",
+    "name":  "payass-pappaya-esignature-platform"
+}

@@ -1,6 +1,8 @@
-﻿# e-signature-platform
+﻿# payass-pappaya-esignature-platform
 
-# Pappaya Sign
+> **Originally:** `payass`
+
+
 
 An e-Signature application
 
@@ -22,4 +24,5 @@ Install Mongo locally.
 ## Build for Production
 
 Run ./deploy.sh to run deployment script
+
 
