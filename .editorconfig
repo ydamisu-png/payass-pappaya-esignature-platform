@@ -1,18 +1,15 @@
-# https://editorconfig.org
-root = true
+﻿root = true
 
 [*]
-charset = utf-8
-end_of_line = lf
-indent_size = 4
 indent_style = space
-insert_final_newline = true
-max_line_length = 80
+indent_size = 2
+end_of_line = lf
+charset = utf-8
 trim_trailing_whitespace = true
+insert_final_newline = true
 
-[*.md]
-max_line_length = 0
+[*.py]
+indent_size = 4
+
+[*.{md,json,yml,yaml}]
 trim_trailing_whitespace = false
-
-[COMMIT_EDITMSG]
-max_line_length = 0
